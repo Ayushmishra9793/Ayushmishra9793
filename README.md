@@ -1,26 +1,30 @@
 # Hey, I'm Ayush Mishra 👋
 
-### Cloud & DevOps | Cloud Infrastructure | CI/CD Automation
+### Cloud & DevOps Engineer · Infrastructure Automation · CI/CD · Kubernetes
 
-I enjoy building, deploying, and automating applications using modern cloud and DevOps tools.
+## 👨‍💻 About Me
 
-Recently completed my **Bachelor's in Computer Applications (Cloud Computing)**. I'm focused on practical infrastructure, containerization, CI/CD pipelines, and cloud-native deployment.
+- **Education:** B.C.A. (Major in Cloud Computing)
+- **Production Experience:** Hands-on with multi-container Docker deployments, Nginx reverse proxy routing, CI/CD pipelines, and Linux server administration (including production deployment work for the **HireShala** platform).
+- **Internship:** Completed a 6-month **Cloud & DevOps Internship** at **MAAS Infosolution Pvt. Ltd.** (Patna), contributing to application deployment and a zero-downtime legacy database migration for the Patna Municipal Corporation (PMC) Vehicle Logbook System.
+- **What I bring:** Practical, end-to-end execution — from provisioning infrastructure with Terraform and containerizing 3-tier apps to automating deployments and setting up observability.
 
 ---
+
 
 ### 🛠️ Tech Stack
 
 **Cloud**
-- AWS · Azure
+- AWS · Azure · Hostinger
 
 **DevOps & Automation**
 - Docker · Kubernetes · Terraform
-- GitHub Actions · Jenkins
+- GitHub Actions · Jenkins · Azure DevOps
 - Git · Linux · Bash · Python
 
 **Monitoring & Web Servers**
-- Prometheus · Grafana · CloudWatch
-- Nginx · Apache · Tomcat
+- Prometheus · Grafana · CloudWatch · Splunk
+- Nginx · Apache · Tomcat 
 
 ---
 
