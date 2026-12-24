@@ -7,10 +7,14 @@
 Building reliable, containerized, and automated cloud infrastructure on **AWS & Azure**.  
 Focused on turning manual deployments into repeatable, production-ready pipelines.
 
-[[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/ayush-mishra-6479aa3aa/)
-[[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Ayushmishra9793)
-[[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:ayushmishra31280@gmail.com)
-[[https://img.shields.io/badge/Open_to_Work-Cloud_/_DevOps_Roles-2EA44F?style=for-the-badge]](mailto:ayushmishra31280@gmail.com)
+   <div align="center">
+   
+   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-mishra-6479aa3aa/)
+   [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ayushmishra9793)
+   [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushmishra31280@gmail.com)
+   ![Open to Work](https://img.shields.io/badge/Open_to_Work-Cloud_/_DevOps_Roles-2EA44F?style=for-the-badge)
+   
+   </div>
 
 </div>
 
