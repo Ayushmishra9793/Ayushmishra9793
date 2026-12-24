@@ -40,44 +40,44 @@ Focused on turning manual deployments into repeatable, production-ready pipeline
 
 ## 🛠️ Tech Stack
 
-**Cloud Platforms**  
-[https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white]
-[https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white]
+### Cloud Platforms
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
-**Containers & Orchestration**  
-[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white]
-[https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white]
-[https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white]
-[https://img.shields.io/badge/Amazon_EKS-FF9900?style=flat-square&logo=amazonaws&logoColor=white]
+### Containers & Orchestration
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
-**IaC & CI/CD Automation**  
-[https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white]
-[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white]
-[https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white]
-[https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white]
-[https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white]
-[https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white]
-[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white]
+### IaC & CI/CD Automation
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Monitoring & Observability**  
-[https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white]
-[https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white]
-[https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white]
-[https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white]
+### Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 
-**Web Servers, Databases & OS**  
-[https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white]
-[https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white]
-[https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black]
-[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white]
-[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white]
-[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white]
-[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black]
+### Web Servers, Databases & OS
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**Languages & Scripting**  
-[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white]
-[https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white]
-[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white]
+### Languages & Scripting
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 ---
 
